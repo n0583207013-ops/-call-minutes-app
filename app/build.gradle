@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' version '8.5.2' }
+android {
+    namespace 'il.minutes'
+    compileSdk 34
+    defaultConfig { applicationId 'il.minutes'; minSdk 19; targetSdk 19; versionCode 1; versionName '1.0' }
+    lint { abortOnError false }
+}
